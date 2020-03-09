@@ -11,7 +11,7 @@
 
 5. the script should open automaticly. If not type in 
 `/jffs/scripts/extstats`
-6. type t1 to start the database setup
+6. type 1 to start the database setup
 7. Enter your database settings. If your user have the rights to create a database, then you can do that in the installer.
 8. You can give the database any name, but the grafana Template works best with the name **router_extstats** 
 if your user dont have the rights to create a database via curl, then you have create on on your own.
