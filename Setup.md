@@ -1,8 +1,9 @@
 # Setup
 
 1. login via ssh into your router
-2. make shure you have AsusWRT-Merlin installed
-3. install entware
+2. make shure you have [AsusWRT-Merlin 384.15 installed](https://www.asuswrt-merlin.net/)
+3. install [install entware](https://github.com/RMerl/asuswrt-merlin.ng/wiki/Entware) and make shure [jffs](https://github.com/RMerl/asuswrt-merlin.ng/wiki/JFFS) is active
+
 4. then paste this command, it downloads the script
 
 ## Install
